@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PromptLab - AI Prompt Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">✦ PromptLab</div>
+    <div>Student AI Studio</div>
+</header>
+
+<section class="hero">
+    <h1>Think Smarter.<br>
+        <span>Prompt Better.</span>
+    </h1>
+    <p>Create powerful AI prompts for your college assignments, projects and research.</p>
+</section>
+
+<main class="container">
+
+    <div class="workspace">
+
+        <!-- INPUT SECTION -->
+        <section class="card">
+            <h2>✦ Build Your AI Prompt</h2>
+
+            <label>What do you want AI to help with?</label>
+            <textarea id="topic" placeholder="Enter your topic or idea..."></textarea>
+
+            <label>Choose Category</label>
+            <select id="category">
+                <option>Study & Learning</option>
+                <option>Assignments</option>
+                <option>Research</option>
+                <option>Coding</option>
+                <option>Creative Projects</option>
+                <option>Career</option>
+            </select>
+
+            <label>AI Role</label>
+            <select id="role">
+                <option>Expert Tutor</option>
+                <option>College Professor</option>
+                <option>Research Assistant</option>
+                <option>Software Developer</option>
+                <option>Creative Expert</option>
+            </select>
+
+            <label>Study Level</label>
+            <select id="level">
+                <option>Undergraduate</option>
+                <option>First Year College</option>
+                <option>Final Year College</option>
+                <option>Postgraduate</option>
+                <option>Beginner</option>
+            </select>
+
+            <label>Writing Style</label>
+            <select id="tone">
+                <option>Simple and Clear</option>
+                <option>Professional</option>
+                <option>Academic</option>
+                <option>Creative</option>
+            </select>
+
+            <label>Output Format</label>
+            <select id="format">
+                <option>Bullet Points</option>
+                <option>Step-by-Step Explanation</option>
+                <option>Table Format</option>
+                <option>Essay Format</option>
+                <option>Presentation Outline</option>
+            </select>
+
+            <label>Additional Instructions</label>
+            <input type="text" id="extra"
+                placeholder="Enter extra requirements...">
+
+            <button class="generate-btn" onclick="generatePrompt()">
+                ✨ Generate My Prompt
+            </button>
+        </section>
+
+        <!-- OUTPUT SECTION -->
+        <section class="card">
+            <h2>🚀 Generated AI Prompt</h2>
+
+            <div class="output" id="output">
+                Your generated prompt will appear here...
+            </div>
+
+            <button class="copy-btn" onclick="copyPrompt()">
+                Copy Prompt
+            </button>
+
+            <button class="clear-btn" onclick="clearPrompt()">
+                Clear
+            </button>
+        </section>
+
+    </div>
+
+    <!-- PROMPT TEMPLATES -->
+    <section class="templates">
+        <h2>Ready-Made Prompt Ideas</h2>
+
+        <div class="template-grid">
+
+            <div class="template"
+                onclick="useTemplate('Explain machine learning with simple examples')">
+                <h3>🧠 Learning</h3>
+                <p>Understand difficult topics.</p>
+            </div>
+
+            <div class="template"
+                onclick="useTemplate('Create a college assignment outline')">
+                <h3>📝 Assignment</h3>
+                <p>Plan your assignments.</p>
+            </div>
+
+            <div class="template"
+                onclick="useTemplate('Create an exam preparation study plan')">
+                <h3>🎯 Exam Preparation</h3>
+                <p>Prepare for your exams.</p>
+            </div>
+
+            <div class="template"
+                onclick="useTemplate('Guide me to build a student coding project')">
+                <h3>💻 Coding</h3>
+                <p>Build coding projects.</p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    Made for Students | PromptLab AI Studio
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
